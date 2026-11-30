@@ -714,7 +714,7 @@ html:lang(ru) .contact-heading .sx,html:lang(uk) .contact-heading .sx{font-size:
       <h2 class="rv contact-heading"><span data-en="Tell us">Porozmawiajmy</span><em class="sx" data-en="about your business">o Twojej firmie</em></h2>
       <p class="c-note rv" data-en="Looking for more enquiries, a stronger brand presence or a launch in Poland? Tell us your goal. We will recommend the right marketing activities for your business and budget.">Chcesz pozyskiwać więcej klientów, wzmocnić wizerunek marki lub wejść na polski rynek? Opisz swój cel. Zaproponujemy działania dopasowane do Twojej firmy i budżetu.</p>
       <div class="c-details rv">
-        <div class="c-row"><span class="k">E-mail</span><a href="mailto:marqepragency@gmail.com">marqepragency@gmail.com</a></div>
+        <div class="c-row"><span class="k">E-mail</span><a href="mailto:marqedigitalagency@gmail.com">marqedigitalagency@gmail.com</a></div>
         <div class="c-row"><span class="k">Instagram</span><a href="https://www.instagram.com/marqe.creative" target="_blank" rel="noopener">@marqe.creative</a></div>
         <div class="c-row"><span class="k" data-en="Where we work">Gdzie działamy</span><span data-en="Warsaw">Warszawa</span></div>
         <div class="c-row"><span class="k" data-en="We speak">Rozmawiamy</span><span>PL · EN · RU · UA</span></div>
@@ -1013,12 +1013,12 @@ html:lang(ru) .contact-heading .sx,html:lang(uk) .contact-heading .sx{font-size:
         sent.textContent=lang==='pl'?'Dziękujemy. Twoje zapytanie zostało wysłane.':translated('Thank you. Your enquiry has been sent.',lang);
         sent.classList.add('show');sent.setAttribute('tabindex','-1');sent.focus();
       }catch(error){
-        err.textContent=({pl:'Nie udało się wysłać zapytania. Spróbuj ponownie lub napisz na marqepragency@gmail.com.',en:'We could not send your enquiry. Please try again or email marqepragency@gmail.com.',ru:'Не удалось отправить заявку. Попробуй ещё раз или напиши на marqepragency@gmail.com.',uk:'Не вдалося надіслати заявку. Спробуй ще раз або напиши на marqepragency@gmail.com.'})[lang];
+        err.textContent=({pl:'Nie udało się wysłać zapytania. Spróbuj ponownie lub napisz na marqedigitalagency@gmail.com.',en:'We could not send your enquiry. Please try again or email marqedigitalagency@gmail.com.',ru:'Не удалось отправить заявку. Попробуй ещё раз или напиши на marqedigitalagency@gmail.com.',uk:'Не вдалося надіслати заявку. Спробуй ще раз або напиши на marqedigitalagency@gmail.com.'})[lang];
         err.classList.add('show');err.setAttribute('tabindex','-1');err.focus();
       }finally{button.innerHTML=previousLabel;button.querySelectorAll('[data-en]').forEach(function(el){el.innerHTML=lang==='pl'?el.getAttribute('data-pl'):translated(el.getAttribute('data-en'),lang);});button.disabled=false;button.removeAttribute('aria-busy');}
       return;
     }
-    err.textContent=({pl:'Napisz do nas: marqepragency@gmail.com',en:'Email us at marqepragency@gmail.com',ru:'Напиши нам: marqepragency@gmail.com',uk:'Напиши нам: marqepragency@gmail.com'})[lang];err.classList.add('show');
+    err.textContent=({pl:'Napisz do nas: marqedigitalagency@gmail.com',en:'Email us at marqedigitalagency@gmail.com',ru:'Напиши нам: marqedigitalagency@gmail.com',uk:'Напиши нам: marqedigitalagency@gmail.com'})[lang];err.classList.add('show');
   });
 
 
