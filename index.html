@@ -841,7 +841,7 @@ html:lang(ru) .contact-heading .sx,html:lang(uk) .contact-heading .sx{font-size:
   }
   ['pl','en','ru','uk'].forEach(function(code){['lng-','m-lng-'].forEach(function(prefix){var b=document.getElementById(prefix+code);if(b)b.addEventListener('click',function(){setLang(code)})})});
   var requestedLang=new URLSearchParams(location.search).get('lang');
-  try{requestedLang=requestedLang||localStorage.getItem('marqe-language')}catch(e){}
+  // Direct visits always start in Polish; explicit language links remain supported.
   setLang(requestedLang==='ua'?'uk':requestedLang||'pl');
 
   fixOrphans(document.body);
