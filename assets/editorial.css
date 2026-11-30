@@ -46,3 +46,25 @@ html:lang(ru) .btn,html:lang(uk) .btn,html:lang(ru) .chip,html:lang(uk) .chip{te
 html:lang(uk) body{font-family:'Manrope',system-ui,sans-serif;font-synthesis:none}
 html:lang(uk) .logo,html:lang(uk) #wordmark,html:lang(uk) .agency-label{font-family:'Jost',system-ui,sans-serif}
 html:lang(ru) .sx,html:lang(uk) .sx{vertical-align:baseline}
+
+/* Collaborations belong to the individual client case. Original brand artwork. */
+.case-partners{grid-column:2/-1;min-width:0;padding-top:8px}
+.case-partners h3{font-size:14px;font-weight:400;letter-spacing:.08em;margin:0 0 20px;text-transform:uppercase;line-height:1.5}
+.case-partners ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.collab-card{display:grid;grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr);align-items:center;gap:12px;border-top:1px solid var(--line);padding:20px 0 12px;text-decoration:none}
+.collab-logo{height:112px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#fff}
+.collab-logo img{display:block;width:100%;height:100%;object-fit:contain}
+.collab-dark{background:#171717}.collab-dark img{padding:14px}
+.collab-times{font-size:24px;font-weight:300;text-align:center;color:var(--grey)}
+.collab-caption{grid-column:1/-1;display:flex;justify-content:space-between;font-size:13px;letter-spacing:.06em;line-height:1.5;margin-top:8px}
+.collab-card:focus-visible{outline:2px solid currentColor;outline-offset:6px}
+.collab-card:hover .collab-caption{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:640px){.case-partners{grid-column:1/-1}.case-partners ul{grid-template-columns:1fr;gap:20px}.collab-logo{height:112px}.collab-card{gap:16px}.case-partners h3{font-size:13px}}
+.collab-logo{width:112px;max-width:100%;justify-self:center}
+.collab-logo img[src$="sanshe-logo.svg"]{transform:scale(2)}
+
+/* Launch hero: clarify the offer while retaining the approved film and wordmark. */
+.hero .hero-positioning{font-size:clamp(12px,1.2vw,15px);letter-spacing:.12em;line-height:1.5;text-transform:uppercase;font-weight:400;margin-bottom:8px}
+.film-controls{display:flex}.film-controls button{font-size:12px;padding:10px 14px;min-width:72px;border:1px solid rgba(255,255,255,.55);background:rgba(0,0,0,.2)}
+.film-controls button:focus-visible{outline:2px solid #fff;outline-offset:4px}
+@media(max-width:640px){.hero .hero-positioning{font-size:12px;letter-spacing:.07em}.hero .meta{margin-top:20px}.hero .cta{margin-top:24px}}

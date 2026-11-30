@@ -1,4 +1,4 @@
-window.MARQE_TRANSLATIONS={
+window.MARQE_TRANSLATIONS = {
   "Skip to contact": {
     "ru": "Перейти к форме",
     "uk": "Перейти до форми"
@@ -305,15 +305,15 @@ window.MARQE_TRANSLATIONS={
   },
   "AI imagery": {
     "ru": "AI-изображения",
-    "uk": "Контент до відкриття"
+    "uk": "AI-зображення"
   },
   "Product and brand imagery created with AI, with art direction tailored to your brand.": {
-    "ru": "Создаём изображения продуктов и бренда с помощью искусственного интеллекта. Продумываем концепцию и визуальную подачу.",
-    "uk": "Готуємо зображення для перших публікацій і рекламних кампаній, щоб знайомити аудиторію з брендом ще до відкриття. Продумуємо концепцію та зберігаємо єдиний візуальний стиль."
+    "ru": "Создаём изображения продуктов и бренда с помощью AI. Продумываем концепцию и сохраняем единый визуальный стиль.",
+    "uk": "Створюємо зображення продуктів і бренду за допомогою AI. Продумуємо концепцію та зберігаємо єдиний візуальний стиль."
   },
   "AI video": {
     "ru": "AI-видео",
-    "uk": "Фото й відео для реклами"
+    "uk": "AI-відео"
   },
   "Short advertising films, product animations and video for social media and websites — from concept and storyboard to editing.": {
     "ru": "Создаём короткие рекламные видео и анимацию продуктов для соцсетей и сайтов — от идеи и раскадровки до монтажа.",
@@ -321,11 +321,11 @@ window.MARQE_TRANSLATIONS={
   },
   "Campaign creative": {
     "ru": "Рекламные креативы",
-    "uk": "Доповнення до зйомок"
+    "uk": "Рекламні креативи"
   },
   "A creative concept, key visual and a cohesive series of images and videos adapted to advertising formats. Ad setup and management are quoted separately.": {
     "ru": "Разрабатываем идею кампании и создаём серию изображений и видео в едином стиле. Адаптируем их под рекламные форматы. Запуск и ведение рекламы рассчитываем отдельно.",
-    "uk": "Поєднуємо матеріали реальних зйомок з AI-візуалами, щоб урізноманітнити стрічку та підтримати стиль бренду. Запуск і ведення реклами розраховуємо окремо."
+    "uk": "Розробляємо ідею кампанії та створюємо серію зображень і відео в єдиному стилі. Адаптуємо їх до рекламних форматів. Запуск і ведення реклами розраховуємо окремо."
   },
   "Send a brief": {
     "ru": "Рассказать о проекте",
@@ -336,7 +336,7 @@ window.MARQE_TRANSLATIONS={
     "uk": "про свій проєкт"
   },
   "Looking for more enquiries, a stronger brand presence or a launch in Poland? Tell us your goal. We will recommend the right marketing activities for your business and budget.": {
-    "ru": "Запускаешь бизнес в Польше или хочешь усилить его позиции? Расскажи о своей задаче. Предложим, как выстроить коммуникацию, контент и продвижение для местной аудитории.",
+    "ru": "Запускаешь бизнес в Польше или хочешь развивать его дальше? Расскажи о своих целях. Поможем определить, с чего начать и как объединить контент, рекламу и коммуникацию, чтобы привлекать клиентов на польском рынке.",
     "uk": "Запускаєш бізнес у Польщі чи хочеш розвивати його далі? Розкажи про свої цілі. Допоможемо визначити, з чого почати та як поєднати контент, рекламу й комунікацію, щоб залучати клієнтів на польському ринку."
   },
   "Where we work": {
@@ -404,8 +404,8 @@ window.MARQE_TRANSLATIONS={
     "uk": "Про твій бізнес"
   },
   "What do you need? Tell us briefly about your business and your goal.": {
-    "ru": "Чем занимается твой бизнес и какую задачу нужно решить?",
-    "uk": "Розкажи про свій бізнес або ідею. Що хочеш запустити, змінити чи покращити?"
+    "ru": "Расскажи о своём бизнесе или идее. Какая помощь нужна сейчас?",
+    "uk": "Розкажи про свій бізнес або ідею. Яка допомога потрібна зараз?"
   },
   "Name": {
     "ru": "Имя",
@@ -552,7 +552,7 @@ window.MARQE_TRANSLATIONS={
     "uk": "AI-контент також створюємо дистанційно для брендів за межами Польщі."
   },
   "13 years of marketing experience. We understand the Polish market and help brands tailor their communication to the local audience.": {
-    "ru": "13 лет опыта в маркетинге. Знаем, как позиционировать бренд на польском рынке: что важно местной аудитории, как с ней говорить и через какие каналы привлекать клиентов. Соединяем стратегию, контент и рекламу в работу на одну цель.",
+    "ru": "13 лет опыта в маркетинге. Знаем, как позиционировать бренд на польском рынке: что важно местной аудитории, как с ней говорить и через какие каналы привлекать клиентов. Объединяем стратегию, контент и рекламу для достижения общей цели.",
     "uk": "13 років досвіду в маркетингу. Знаємо, як позиціонувати бренд на польському ринку: що важливо місцевій аудиторії, як із нею спілкуватися та через які канали залучати клієнтів. Поєднуємо стратегію, контент і рекламу заради спільної мети."
   },
   "Views in the last 30 days, as shown in the supplied screenshot": {
@@ -566,5 +566,105 @@ window.MARQE_TRANSLATIONS={
   "71.9k": {
     "ru": "71,9 тыс.",
     "uk": "71,9 тис."
+  },
+  "Marketing built from the ground up": {
+    "ru": "Маркетинг с нуля",
+    "uk": "Маркетинг з нуля"
+  },
+  "We developed the salon’s positioning for the Polish market and coordinated its marketing — from communication and content to advertising and brand collaborations.": {
+    "ru": "Разработали позиционирование салона на польском рынке и взяли на себя координацию маркетинга: коммуникацию, контент, рекламу и коллаборации с брендами.",
+    "uk": "Розробили позиціонування салону на польському ринку й координували маркетинг: комунікацію, контент, рекламу та колаборації з брендами."
+  },
+  "We developed the bistro’s positioning for the Polish market, started promotion before opening and coordinated content, advertising, collaborations and pop-ups.": {
+    "ru": "Разработали позиционирование бистро на польском рынке, начали продвижение до открытия и координировали контент, рекламу, коллаборации и поп-апы.",
+    "uk": "Розробили позиціонування бістро на польському ринку, почали просування до відкриття й координували контент, рекламу, колаборації та попапи."
+  },
+  "The client came to us with a name and logo. We developed how the brand would present itself to the Polish audience and coordinated the marketing rollout.": {
+    "ru": "Клиент пришёл с готовыми названием и логотипом. Мы продумали, как представить бренд польской аудитории, и координировали реализацию маркетинга.",
+    "uk": "Клієнт прийшов із готовими назвою та логотипом. Ми продумали, як представити бренд польській аудиторії, і координували втілення маркетингового плану."
+  },
+  "Marketing coordination: aligning the plan, content production, campaigns and partner communication.": {
+    "ru": "Координировали маркетинг: объединяли план продвижения, производство контента, рекламные кампании и работу с партнёрами.",
+    "uk": "Координували маркетинг: узгоджували план просування, створення контенту, рекламні кампанії та роботу з партнерами."
+  },
+  "Brand collaborations: organising cooperation and coordinating communication with partners.": {
+    "ru": "Организовывали коллаборации с брендами и координировали общение с партнёрами.",
+    "uk": "Організовували колаборації з брендами та координували спілкування з партнерами."
+  },
+  "Collaborations and pop-ups: organising joint activities and coordinating partners.": {
+    "ru": "Организовывали коллаборации и поп-апы, координировали совместную работу партнёров.",
+    "uk": "Організовували колаборації й попапи та координували спільну роботу партнерів."
+  },
+  "Selected brand collaborations": {
+    "ru": "Коллаборации с брендами",
+    "uk": "Колаборації з брендами"
+  },
+  "Promotion before opening": {
+    "ru": "Продвижение до открытия",
+    "uk": "Просування до відкриття"
+  },
+  "For Kicia, we created the first six Instagram posts with AI, then launched ads directing people to the profile. The space was still being renovated, so this let us introduce the bistro and build an audience before opening.": {
+    "ru": "Для Kicia мы создали первые шесть постов в Instagram с помощью AI, затем запустили рекламу на профиль. В помещении ещё шёл ремонт, а мы уже знакомили аудиторию с бистро и привлекали первых подписчиков.",
+    "uk": "Для Kicia ми створили перші шість дописів в Instagram за допомогою AI, а потім запустили рекламу на профіль. У приміщенні ще тривав ремонт, а ми вже знайомили аудиторію з бістро й залучали перших підписників."
+  },
+  "Explore the Kicia project ↗": {
+    "ru": "Посмотреть проект Kicia ↗",
+    "uk": "Переглянути проєкт Kicia ↗"
+  },
+  "AI can help create advertising and social content without a full shoot with a studio, models and a production crew. Depending on the brief, it can reduce production costs and make promotion possible before a business opens.": {
+    "ru": "AI помогает создавать контент для рекламы и соцсетей без полноценной съёмки со студией, моделями и командой. В зависимости от задачи это может сократить расходы на производство и начать продвижение ещё до открытия бизнеса.",
+    "uk": "AI допомагає створювати контент для реклами й соцмереж без повноцінної зйомки зі студією, моделями та командою. Залежно від завдання це може зменшити витрати на виробництво й дати змогу почати просування ще до відкриття бізнесу."
+  },
+  "Creator partnerships": {
+    "ru": "Сотрудничество с блогерами",
+    "uk": "Співпраця з блогерами"
+  },
+  "We select local creators whose audiences fit your brand, agree on the collaboration and coordinate publication.": {
+    "ru": "Подбираем местных блогеров под аудиторию бренда, согласовываем условия сотрудничества и координируем публикации.",
+    "uk": "Добираємо місцевих блогерів під аудиторію бренду, погоджуємо умови співпраці та координуємо публікації."
+  },
+  "Communication in Polish": {
+    "ru": "Коммуникация на польском",
+    "uk": "Комунікація польською"
+  },
+  "We handle correspondence and discussions with creators, partners and suppliers in Polish on behalf of your business, from first contact to agreed arrangements.": {
+    "ru": "Берём на себя переписку и переговоры на польском с блогерами, партнёрами и подрядчиками от имени твоего бизнеса — от первого контакта до согласования деталей.",
+    "uk": "Беремо на себе листування й переговори польською з блогерами, партнерами та підрядниками від імені твого бізнесу — від першого контакту до узгодження деталей."
+  },
+  "By email": {
+    "ru": "Ответим на email",
+    "uk": "Відповімо на email"
+  },
+  "Tell us about your project": {
+    "ru": "Рассказать о проекте",
+    "uk": "Розповісти про проєкт"
+  },
+  "We will reply to the email address you provide.": {
+    "ru": "Ответим на указанный email.",
+    "uk": "Відповімо на вказаний email."
+  },
+  "Brand / company (optional)": {
+    "ru": "Бренд или компания · необязательно",
+    "uk": "Бренд або компанія · необов’язково"
+  },
+  "Use your own words — we will help you choose the right services.": {
+    "ru": "Напиши своими словами — поможем подобрать услуги.",
+    "uk": "Напиши своїми словами — допоможемо підібрати послуги."
+  },
+  "Help me choose": {
+    "ru": "Помогите выбрать",
+    "uk": "Допоможіть обрати"
+  },
+  "Marketing for brands in Poland": {
+    "ru": "Маркетинг для брендов в Польше",
+    "uk": "Маркетинг для брендів у Польщі"
+  },
+  "I have read the <a href=\"polityka-prywatnosci.html\">privacy policy</a>. The data controller is Tetiana Piaskowska - Her Content Agency, operating under the MARQÈ brand.": {
+    "ru": "Я ознакомился(-ась) с <a href=\"polityka-prywatnosci.html\">политикой конфиденциальности</a>. Администратор данных — Tetiana Piaskowska - Her Content Agency, работающая под брендом MARQÈ.",
+    "uk": "Я ознайомився(-лася) з <a href=\"polityka-prywatnosci.html\">політикою конфіденційності</a>. Адміністратор даних — Tetiana Piaskowska - Her Content Agency, що працює під брендом MARQÈ."
+  },
+  "Play": {
+    "ru": "Воспроизвести видео",
+    "uk": "Відтворити відео"
   }
 };
