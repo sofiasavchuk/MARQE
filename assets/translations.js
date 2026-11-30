@@ -556,8 +556,8 @@ window.MARQE_TRANSLATIONS = {
     "uk": "13 років досвіду в маркетингу. Знаємо, як позиціонувати бренд на польському ринку: що важливо місцевій аудиторії, як із нею спілкуватися та через які канали залучати клієнтів. Поєднуємо стратегію, контент і рекламу заради спільної мети."
   },
   "Views in the last 30 days, as shown in the supplied screenshot": {
-    "ru": "Просмотры за последние 30 дней по предоставленному скриншоту",
-    "uk": "Перегляди за останні 30 днів за наданим скриншотом"
+    "ru": "Просмотры за 30 дней на момент снимка",
+    "uk": "Перегляди за 30 днів на момент знімка"
   },
   "493.4k": {
     "ru": "493,4 тыс.",
@@ -666,5 +666,37 @@ window.MARQE_TRANSLATIONS = {
   "Play": {
     "ru": "Воспроизвести видео",
     "uk": "Відтворити відео"
+  },
+  "Strategy · Content · Advertising": {
+    "ru": "Стратегия · Контент · Реклама",
+    "uk": "Стратегія · Контент · Реклама"
+  },
+  "Helping brands connect with customers": {
+    "ru": "Помогаем брендам находить клиентов в Польше",
+    "uk": "Допомагаємо брендам знаходити клієнтів у Польщі"
+  },
+  "2 years of collaboration — since opening": {
+    "ru": "2 года сотрудничества — с открытия",
+    "uk": "2 роки співпраці — від відкриття"
+  },
+  "6 months of collaboration — since opening": {
+    "ru": "6 месяцев сотрудничества — с открытия",
+    "uk": "6 місяців співпраці — від відкриття"
+  },
+  "We brought TAITH and SANSHÉ together for a retail partnership. Visitors can discover the fragrances and try the brand’s products at the salon.": {
+    "ru": "Мы организовали торговое партнёрство SANSHÉ с TAITH. В салоне можно познакомиться с ароматами и попробовать продукцию бренда.",
+    "uk": "Ми організували торговельне партнерство SANSHÉ з TAITH. У салоні можна познайомитися з ароматами й спробувати продукцію бренду."
+  },
+  "We organised a summer collaboration between KICIA, FIT-13 and Ukrainian Running Club, with breakfast and matcha at the bistro.": {
+    "ru": "Мы организовали летнюю коллаборацию KICIA с FIT-13 и Ukrainian Running Club — с завтраками и матчей в бистро.",
+    "uk": "Ми організували літню колаборацію KICIA з FIT-13 та Ukrainian Running Club — зі сніданками й матчею в бістро."
+  },
+  "We connected KICIA with El Koktel to develop the bistro’s evening offering and a cocktail menu tailored to local guests.": {
+    "ru": "Мы организовали сотрудничество KICIA с El Koktel для развития вечернего формата бистро и создания коктейльной карты для местной аудитории.",
+    "uk": "Ми організували співпрацю KICIA з El Koktel для розвитку вечірнього формату бістро й створення коктейльної карти для місцевої аудиторії."
+  },
+  "Promotion before opening? See how we used AI to launch Kicia.": {
+    "ru": "Продвижение ещё до открытия? Посмотри, как мы использовали AI для запуска Kicia.",
+    "uk": "Просування ще до відкриття? Подивись, як ми використали AI для запуску Kicia."
   }
 };

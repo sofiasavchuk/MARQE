@@ -68,3 +68,5 @@ html:lang(ru) .sx,html:lang(uk) .sx{vertical-align:baseline}
 .film-controls{display:flex}.film-controls button{font-size:12px;padding:10px 14px;min-width:72px;border:1px solid rgba(255,255,255,.55);background:rgba(0,0,0,.2)}
 .film-controls button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 @media(max-width:640px){.hero .hero-positioning{font-size:12px;letter-spacing:.07em}.hero .meta{margin-top:20px}.hero .cta{margin-top:24px}}
+
+.case-duration{grid-column:2/-1;font-size:15px;letter-spacing:.02em;margin:0 0 18px}.collab-description{font-size:16px;line-height:1.65;margin:16px 0 0;max-width:52ch}@media(max-width:640px){.case-duration{grid-column:1/-1}.collab-description{font-size:15px}}
