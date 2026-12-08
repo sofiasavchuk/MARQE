@@ -2,6 +2,10 @@
 <html lang="pl">
 <head>
 <meta charset="UTF-8">
+<link rel="icon" href="/favicon.ico?v=20261208" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=20261208">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=20261208">
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MARQÈ — Digital Agency · Warszawa</title>
 <meta name="description" content="MARQÈ — Creative &amp; Digital Agency. Warszawa. Social media, Meta i Google Ads, strategia marki oraz produkcja foto i wideo, także z AI.">
@@ -551,7 +555,7 @@ html:lang(ru) .contact-heading .sx,html:lang(uk) .contact-heading .sx{font-size:
 <div id="scroll-container">
   <header class="hero in" id="top">
     <div class="hero-media">
-      <video id="bg-video" src="assets/hero-2.mp4" poster="assets/hero-2-poster.jpg" muted playsinline preload="none" aria-hidden="true"></video>
+      <video id="bg-video" src="assets/hero-2.mp4" poster="assets/hero-2-poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
     </div>
     <div class="hero-inner" id="hero-content">
       <h1 aria-label="MARQÈ" id="wordmark"><span class="chm"><span class="ch">M</span></span><span class="chm"><span class="ch">A</span></span><span class="chm"><span class="ch">R</span></span><span class="chm"><span class="ch">Q</span></span><span class="chm"><span class="ch">È</span></span></h1>
@@ -887,16 +891,18 @@ html:lang(ru) .contact-heading .sx,html:lang(uk) .contact-heading .sx{font-size:
       video.poster='assets/hero-'+variant+'-poster.jpg';
     }
     var motion=matchMedia('(prefers-reduced-motion: reduce)'),userPaused=motion.matches,inView=true;
-    video.loop=true;
+    video.muted=true;video.defaultMuted=true;video.playsInline=true;video.loop=true;
     function label(){var en=video.paused?'Play':'Pause',pl=video.paused?'Odtwórz':'Pauza';toggle.dataset.en=en;toggle.dataset.pl=pl;toggle.textContent=lang==='pl'?pl:translated(en,lang);hero.classList.toggle('film-paused',video.paused);}
     function sync(){
       if(userPaused||document.hidden||!inView){video.pause();label();return;}
-      var result=video.play();if(result)result.catch(function(){userPaused=true;label();});
+      var result=video.play();if(result)result.catch(function(){label();});
     }
     video.addEventListener('play',label);video.addEventListener('pause',label);
     video.addEventListener('error',function(){video.pause();toggle.hidden=true;hero.classList.add('film-paused');});
     toggle.addEventListener('click',function(){userPaused=!video.paused;sync();});
     document.addEventListener('visibilitychange',sync);
+    video.addEventListener('loadeddata',sync);
+    window.addEventListener('pageshow',sync);
     motion.addEventListener('change',function(e){userPaused=e.matches;sync();});
     if('IntersectionObserver' in window)new IntersectionObserver(function(entries){inView=entries[0].isIntersecting;sync();},{threshold:0}).observe(hero);
     label();sync();
