@@ -77,8 +77,9 @@ html:lang(ru) .sx,html:lang(uk) .sx{vertical-align:baseline}
 .work-row>.nm{grid-area:name}
 .work-row>.case-gallery{grid-area:visual;margin:0;max-width:none}
 .work-row>.case-gallery figcaption{display:none}
-.work-row>.case-gallery a{display:block;aspect-ratio:1.12;overflow:hidden;background:#eee}
-.work-row>.case-gallery img{width:100%;height:100%;object-fit:cover;object-position:top}
+.work-row>.case-gallery a{display:block;aspect-ratio:721 / 637;overflow:hidden;background:#eee}
+.work-row>.case-gallery a[href*="kicia-grid"]{aspect-ratio:722 / 637}
+.work-row>.case-gallery img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
 .case-results{grid-area:results;align-self:center;min-width:0}
 .case-results .case-metric{display:block;margin:0 0 24px}
 .case-results .case-metric strong,.case-results .case-metric span{display:block}
