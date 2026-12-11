@@ -21,7 +21,7 @@ html .chip,html:lang(ru) .chip,html:lang(uk) .chip{font-size:15px;line-height:1.
 .case-summary{max-width:46ch}.work-row .tags{max-width:65ch}
 .f-block{margin-bottom:32px}.f-input{font-size:18px;line-height:1.6}
 .rv{transform:translateY(18px);transition:opacity .55s var(--ease),transform .55s var(--ease)}
-.acc-body{transition:grid-template-rows .4s var(--ease)}
+.acc-body{transition:grid-template-rows .3s var(--ease)}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.linkline:hover span{transform:translateX(4px)}}
 @media(min-width:761px) and (max-width:1200px){.nav .right ul,.nav .right .lng{display:none}.burger{display:block}}
 @media(max-width:1024px){:root{--s7:96px;--s6:64px}.s2-note,.wwd-note,.contact .c-note,.a-d{font-size:17px}}
