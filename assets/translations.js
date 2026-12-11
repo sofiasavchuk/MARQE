@@ -439,7 +439,7 @@ window.MARQE_TRANSLATIONS = {
     "ru": "Политика конфиденциальности",
     "uk": "Політика конфіденційності"
   },
-  "I consent to the processing of my personal data by MARQÈ in order to respond to this inquiry, in line with the <a href=\"polityka-prywatnosci.html\">privacy policy (RODO/GDPR)</a>.": {
+  "I consent to the processing of my personal data by MARQÉ in order to respond to this inquiry, in line with the <a href=\"polityka-prywatnosci.html\">privacy policy (RODO/GDPR)</a>.": {
     "ru": "Согласен на обработку персональных данных для ответа на заявку в соответствии с <a href=\"polityka-prywatnosci.html\">политикой конфиденциальности</a>.",
     "uk": "Погоджуюся на обробку персональних даних для відповіді на заявку відповідно до <a href=\"polityka-prywatnosci.html\">політики конфіденційності</a>."
   },
@@ -508,16 +508,16 @@ window.MARQE_TRANSLATIONS = {
     "uk": "Google-профіль"
   },
   "Title страницы": {
-    "ru": "MARQÈ — маркетинг и контент в Варшаве",
-    "uk": "MARQÈ — маркетинг і контент у Варшаві"
+    "ru": "MARQÉ — маркетинг и контент в Варшаве",
+    "uk": "MARQÉ — маркетинг і контент у Варшаві"
   },
   "Meta description": {
-    "ru": "SMM, реклама в Meta и Google, айдентика, фото, видео и AI-контент. MARQÈ помогает брендам выходить на польский рынок и развивать продвижение.",
-    "uk": "SMM, реклама в Meta та Google, айдентика, фото, відео й AI-контент. MARQÈ допомагає брендам виходити на польський ринок і розвивати просування."
+    "ru": "SMM, реклама в Meta и Google, айдентика, фото, видео и AI-контент. MARQÉ помогает брендам выходить на польский рынок и развивать продвижение.",
+    "uk": "SMM, реклама в Meta та Google, айдентика, фото, відео й AI-контент. MARQÉ допомагає брендам виходити на польський ринок і розвивати просування."
   },
   "Футер": {
-    "ru": "MARQÈ © 2026 · Варшава · Польша",
-    "uk": "MARQÈ © 2026 · Варшава · Польща"
+    "ru": "MARQÉ © 2026 · Варшава · Польша",
+    "uk": "MARQÉ © 2026 · Варшава · Польща"
   },
   "Warsaw": {
     "ru": "Варшава",
@@ -659,9 +659,9 @@ window.MARQE_TRANSLATIONS = {
     "ru": "Маркетинг для брендов в Польше",
     "uk": "Маркетинг для брендів у Польщі"
   },
-  "I have read the <a href=\"polityka-prywatnosci.html\">privacy policy</a>. The data controller is Tetiana Piaskowska - Her Content Agency, operating under the MARQÈ brand.": {
-    "ru": "Я ознакомился(-ась) с <a href=\"polityka-prywatnosci.html\">политикой конфиденциальности</a>. Администратор данных — Tetiana Piaskowska - Her Content Agency, работающая под брендом MARQÈ.",
-    "uk": "Я ознайомився(-лася) з <a href=\"polityka-prywatnosci.html\">політикою конфіденційності</a>. Адміністратор даних — Tetiana Piaskowska - Her Content Agency, що працює під брендом MARQÈ."
+  "I have read the <a href=\"polityka-prywatnosci.html\">privacy policy</a>. The data controller is Tetiana Piaskowska - Her Content Agency, operating under the MARQÉ brand.": {
+    "ru": "Я ознакомился(-ась) с <a href=\"polityka-prywatnosci.html\">политикой конфиденциальности</a>. Администратор данных — Tetiana Piaskowska - Her Content Agency, работающая под брендом MARQÉ.",
+    "uk": "Я ознайомився(-лася) з <a href=\"polityka-prywatnosci.html\">політикою конфіденційності</a>. Адміністратор даних — Tetiana Piaskowska - Her Content Agency, що працює під брендом MARQÉ."
   },
   "Play": {
     "ru": "Воспроизвести видео",
